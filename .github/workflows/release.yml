@@ -164,7 +164,7 @@ jobs:
 
       # 上传构建产物和聚合包到 GitHub Release
       - name: Upload Release Asset
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ github.ref_name }}
           files: |
