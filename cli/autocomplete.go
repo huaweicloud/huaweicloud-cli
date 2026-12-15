@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/chnsz/go-prompt"
+	"github.com/c-bata/go-prompt"
 
 	"hwcloudcli/common"
 	"hwcloudcli/config"

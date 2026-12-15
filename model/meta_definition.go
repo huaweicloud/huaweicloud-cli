@@ -3,7 +3,7 @@
 package model
 
 import (
-	"github.com/chnsz/go-prompt"
+	"github.com/c-bata/go-prompt"
 
 	"hwcloudcli/common"
 )

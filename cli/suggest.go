@@ -3,14 +3,12 @@
 package cli
 
 import (
-	"sort"
-	"strings"
-
-	"github.com/chnsz/go-prompt"
-
+	"github.com/c-bata/go-prompt"
 	"hwcloudcli/config"
 	"hwcloudcli/model"
 	"hwcloudcli/util"
+	"sort"
+	"strings"
 )
 
 func sortPromptSuggest(result []prompt.Suggest) {

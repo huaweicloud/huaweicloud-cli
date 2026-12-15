@@ -11,7 +11,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/chnsz/go-prompt"
+	"github.com/c-bata/go-prompt"
 	"golang.org/x/term"
 
 	"hwcloudcli/common"

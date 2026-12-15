@@ -9,7 +9,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/chnsz/go-prompt"
+	"github.com/c-bata/go-prompt"
 
 	"hwcloudcli/model"
 )
